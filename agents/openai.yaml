@@ -1,5 +1,5 @@
 interface:
   display_name: "会话复核"
-  short_description: "承接项目上下文和多轮纠正，保存并回读任务说明，支持暂停及查看原始记录"
+  short_description: "结合上下文，帮你把零散的表达、补充和纠正整理成清楚的任务说明"
 policy:
   allow_implicit_invocation: true
